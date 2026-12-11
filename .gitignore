@@ -1,0 +1,7 @@
+# Arquivos gerados ao rodar
+cotacoes.db
+cotacao.txt
+
+# Binários
+/server/server
+/client/client
